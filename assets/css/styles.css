@@ -41,10 +41,10 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: var(--text-main);
   background:
-    radial-gradient(circle at 12% 12%, rgba(240, 98, 192, 0.35), transparent 28%),
-    radial-gradient(circle at 85% 20%, rgba(67, 215, 255, 0.24), transparent 24%),
-    radial-gradient(circle at 50% 90%, rgba(126, 107, 255, 0.22), transparent 24%),
-    linear-gradient(135deg, #070912 0%, #0b1030 48%, #06111f 100%);
+    radial-gradient(circle at 18% 18%, rgba(198, 214, 226, 0.28), transparent 26%),
+    radial-gradient(circle at 82% 20%, rgba(111, 169, 208, 0.30), transparent 24%),
+    radial-gradient(circle at 50% 88%, rgba(23, 63, 145, 0.26), transparent 24%),
+    linear-gradient(135deg, #08101d 0%, #10233f 50%, #09172b 100%);
   overflow-x: hidden;
   position: relative;
 }
@@ -98,7 +98,7 @@ header {
   height: 460px;
   top: -110px;
   left: -90px;
-  background: radial-gradient(circle, rgba(240, 98, 192, 0.9), rgba(240, 98, 192, 0.06));
+  background: radial-gradient(circle, rgba(198, 214, 226, 0.78), rgba(198, 214, 226, 0.05));
   animation: floatBlob1 12s infinite;
 }
 
@@ -107,7 +107,7 @@ header {
   height: 430px;
   top: 14%;
   right: -100px;
-  background: radial-gradient(circle, rgba(67, 215, 255, 0.85), rgba(67, 215, 255, 0.06));
+  background: radial-gradient(circle, rgba(111, 169, 208, 0.78), rgba(111, 169, 208, 0.05));
   animation: floatBlob2 14s infinite;
 }
 
@@ -116,7 +116,7 @@ header {
   height: 390px;
   bottom: -120px;
   left: 16%;
-  background: radial-gradient(circle, rgba(126, 107, 255, 0.88), rgba(126, 107, 255, 0.06));
+  background: radial-gradient(circle, rgba(23, 63, 145, 0.82), rgba(23, 63, 145, 0.05));
   animation: floatBlob3 13s infinite;
 }
 
@@ -125,7 +125,7 @@ header {
   height: 420px;
   bottom: 2%;
   right: 6%;
-  background: radial-gradient(circle, rgba(61, 155, 255, 0.42), rgba(61, 155, 255, 0.04));
+  background: radial-gradient(circle, rgba(111, 169, 208, 0.32), rgba(111, 169, 208, 0.03));
   animation: floatBlob4 16s infinite;
 }
 
@@ -159,18 +159,21 @@ header {
 
 /* Navbar */
 .site-header {
-  padding: 1.2rem 0 0;
+  padding: 0;
+  width: 100%;
 }
 
 .glass-navbar {
   position: relative;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 24px;
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
-  padding: 0.9rem 1rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 0;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  padding: 1rem 0;
   overflow: hidden;
 }
 
@@ -181,6 +184,7 @@ header {
   display: inline-flex;
   align-items: center;
   font-size: 1.9rem;
+  padding: 0.2rem 0;
 }
 
 .navbar-brand-glass:hover {
@@ -461,6 +465,18 @@ header {
 
 .form-select.custom-input {
   color: #fff;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, rgba(255, 255, 255, 0.8) 50%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.8) 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 12px) calc(50% - 3px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 2.8rem;
 }
 
 .form-select.custom-input option {
@@ -498,18 +514,18 @@ header {
   min-height: 62px;
   border: none;
   border-radius: 16px;
-  background: linear-gradient(90deg, #7291ff 0%, #b45dd3 100%);
+  background: linear-gradient(90deg, #c6d6e2 0%, #6fa9d0 52%, #173f91 100%);
   color: #ffffff;
   font-weight: 700;
   font-size: 1.15rem;
-  box-shadow: 0 12px 24px rgba(114, 145, 255, 0.24);
+  box-shadow: 0 12px 24px rgba(23, 63, 145, 0.24);
   transition: var(--transition-fast);
 }
 
 .pay-btn:hover {
   color: #fff;
   transform: translateY(-2px);
-  box-shadow: 0 18px 28px rgba(114, 145, 255, 0.28);
+  box-shadow: 0 18px 28px rgba(23, 63, 145, 0.30);
 }
 
 /* Footer */
@@ -662,12 +678,12 @@ header {
 
 @media (max-width: 767.98px) {
   .site-header {
-    padding-top: 0.9rem;
+    padding-top: 0;
   }
 
   .glass-navbar {
-    border-radius: 20px;
-    padding: 0.8rem 1rem;
+    border-radius: 0;
+    padding: 0.85rem 0;
   }
 
   .navbar-brand-glass {
@@ -719,7 +735,8 @@ header {
     font-size: 2.3rem;
   }
 
-  .custom-input {
+  .custom-input,
+  .form-select.custom-input {
     min-height: 52px;
     font-size: 1rem;
   }
@@ -740,11 +757,15 @@ header {
 
 @media (max-width: 575.98px) {
   .site-header {
-    padding-top: 0.75rem;
+    padding-top: 0;
   }
 
   .payment-page {
     padding-top: 1.2rem;
+  }
+
+  .payment-shell {
+    padding: 0.95rem;
   }
 
   .payment-card-wrapper {
@@ -801,6 +822,29 @@ header {
 
   .navbar-brand-glass {
     font-size: 1.2rem;
+  }
+
+  .payment-form-panel {
+    padding-left: 0;
+  }
+
+  .payment-form-panel .row {
+    --bs-gutter-x: 0.75rem;
+  }
+
+  .custom-input,
+  .form-select.custom-input {
+    min-height: 50px;
+    font-size: 0.96rem;
+  }
+
+  .cvv-input {
+    padding-right: 2.8rem;
+  }
+
+  .cvv-toggle {
+    right: 0.75rem;
+    font-size: 0.98rem;
   }
 
   .footer-mini-grid {

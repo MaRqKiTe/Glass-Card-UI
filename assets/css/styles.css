@@ -34,14 +34,36 @@
   box-sizing: border-box;
 }
 
-/* Firefox */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: var(--accent-1) rgba(11, 16, 32, 0.6);
-}
-
 html {
   scroll-behavior: smooth;
+
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: #6fa9d0 rgba(9, 23, 43, 0.88);
+}
+
+/* Scrollbar documento */
+html::-webkit-scrollbar {
+  width: 12px;
+}
+
+html::-webkit-scrollbar-track {
+  background: rgba(9, 23, 43, 0.88);
+}
+
+html::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c6d6e2 0%, #6fa9d0 55%, #173f91 100%);
+  border-radius: 999px;
+  border: 2px solid rgba(9, 23, 43, 0.88);
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #d7e4ec 0%, #7db4d8 55%, #1c4ba8 100%);
+}
+
+html::-webkit-scrollbar-corner {
+  background: rgba(9, 23, 43, 0.88);
 }
 
 body {
@@ -56,6 +78,10 @@ body {
     linear-gradient(135deg, #08101d 0%, #10233f 50%, #09172b 100%);
   overflow-x: hidden;
   position: relative;
+
+  /* Firefox refuerzo */
+  scrollbar-width: thin;
+  scrollbar-color: #6fa9d0 rgba(9, 23, 43, 0.88);
 }
 
 a {
@@ -67,37 +93,6 @@ footer,
 header {
   position: relative;
   z-index: 2;
-}
-
-/* SCROLLBAR MODERNO GLASS */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: rgba(11, 16, 32, 0.6);
-  backdrop-filter: blur(6px);
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(
-    180deg,
-    var(--accent-1),
-    var(--accent-2),
-    var(--accent-3)
-  );
-  border-radius: 999px;
-  border: 2px solid rgba(11, 16, 32, 0.6);
-  transition: var(--transition-fast);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(
-    180deg,
-    var(--accent-2),
-    var(--accent-3),
-    var(--accent-1)
-  );
 }
 
 /* Fondo animado */
